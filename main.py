@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
 """Write the one-line elevator excuse entry to entry.txt.
 
 The competition asks for exactly one line of English, 160 characters or
@@ -42,9 +43,14 @@ def main() -> int:
         print("Entry line must be a single line.", file=sys.stderr)
         return 1
 
-    directory = output_directory()
-    directory.mkdir(parents=True, exist_ok=True)
-    target = directory / "entry.txt"
+    if len(sys.argv) > 1:
+        # Optional local-testing override: write directly to argv[1].
+        target = Path(sys.argv[1])
+        target.parent.mkdir(parents=True, exist_ok=True)
+    else:
+        directory = output_directory()
+        directory.mkdir(parents=True, exist_ok=True)
+        target = directory / "entry.txt"
     target.write_text(ENTRY_LINE, encoding="utf-8")
     print(f"Wrote {length} characters to {target}")
     return 0

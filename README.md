@@ -1,8 +1,8 @@
 # Closed Building Policy
 
-[![make.fun](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83.svg)](https://make.fun/c/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83)
-[![rank](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83/rank/heruruben-hub/elevator-between-floors-20261223.svg)](https://make.fun/c/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83)
-[![reward](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83/reward/heruruben-hub/elevator-between-floors-20261223.svg)](https://make.fun/c/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83)
+[![make.fun · u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83)
+[![rank](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83/heruruben-hub/elevator-between-floors-20261223/rank.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83)
+[![reward](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83/heruruben-hub/elevator-between-floors-20261223/reward.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83)
 
 An entry for "The Funniest One-Line Excuse Your Elevator Gave for Stopping
 Between Floors": exactly one line of English, 160 characters or fewer, in the
